@@ -29,6 +29,8 @@ from argparse import ArgumentParser
 try:
     from rich.console import Console
     from rich.table import Table
+import utils.transport
+import utils.session
 except ImportError:
     print("Couldn't import modules -- run `./bench.sh venv` first")
     raise
